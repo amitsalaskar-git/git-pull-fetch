@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample HTML Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .button {
+            background-color: #0078D4;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+        .button:hover {
+            background-color: #005A9E;
+        }
+        table {
+            border-collapse: collapse;
+            width: 50%;
+        }
+        table, th, td {
+            border: 1px solid #555;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Sample HTML Page</h1>
+
+    <p>This is a simple example of an HTML page that includes text, a table, and a form.</p>
+
+    <h2>Sample Table</h2>
+    <table>
+        <tr>
+            <th>Item</th>
+            <th>Value</th>
+        </tr>
+        <tr>
+            <td>CPU</td>
+            <td>4 Cores</td>
+        </tr>
+        <tr>
+            <td>Memory</td>
+            <td>16 GB</td>
+        </tr>
+    </table>
+
+    <h2>Sample Form</h2>
+    <form>
+        <label for="name">Your Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Email ID:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <button type="submit" class="button">Submit</button>
+    </form>
+
+</body>
+</html>
